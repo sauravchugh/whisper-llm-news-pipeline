@@ -23,7 +23,7 @@ flowchart LR
 
 ## Original evaluation: 12 clips, four languages
 
-These figures come from the combined final results CSV used in the original term paper (not a new run). Each language has three news clips. Source recordings came from BBC News, BBC Hindi, DW Deutsch and NU.nl. The numeric metrics are included below, with short, attributed generated excerpts and source links; the original broadcast audio, full news transcripts and complete archived articles are not redistributed.
+These figures come from the combined final results CSV used in the original term paper (not a new run). Each language has three news clips. Source recordings came from BBC News, BBC Hindi, DW Deutsch and NU.nl. The numeric metrics are included below, with short, attributed generated excerpts and source links; the original broadcast audio and full news transcripts are not redistributed. One complete generated draft is shown separately.
 
 | Language | Clips | Mean segment confidence | Mean perplexity |
 |---|---:|---:|---:|
@@ -32,7 +32,7 @@ These figures come from the combined final results CSV used in the original term
 | Hindi | 3 | 0.7567 | 51.27 |
 | Dutch | 3 | 0.8106 | 84.77 |
 
-See [four generated article samples with original source links](examples/historical-samples.md) and [all twelve recorded observations](results/historical_metrics.csv) or run `python report_results.py` to reproduce the means without an API key or model downloads.
+See [four generated article samples with original source links](examples/historical-samples.md) and [a complete generated English article](examples/english-full-article.md), plus [all twelve recorded observations](results/historical_metrics.csv) or run `python report_results.py` to reproduce the means without an API key or model downloads.
 
 **What I learned:** The weakest Dutch sample had mean confidence 0.6894 and perplexity 143.34. Higher-confidence Dutch examples had lower perplexity. The Hindi samples showed a similar descriptive trend. German showed that high ASR confidence does not guarantee easy-to-predict article text. Qualitative analysis also found confident but incorrect words in transcripts, and omission of unclear segments in generated drafts.
 

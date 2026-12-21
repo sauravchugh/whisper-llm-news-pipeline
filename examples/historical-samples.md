@@ -4,6 +4,8 @@ One representative example for each evaluated language, taken from the archived 
 
 ## English: english-02
 
+[Read the complete archived generated article](english-full-article.md).
+
 **Source audio/video:** [BBC / international news](https://youtu.be/zhupqOQqAIw)
 
 **Generated headline:** Putin Confirms US Negotiators to Discuss Ukraine Peace
