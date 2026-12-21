@@ -1,0 +1,7 @@
+openai-whisper==20250625
+torch==2.9.1
+openai==2.8.1
+python-dotenv==1.2.1
+transformers==4.57.3
+numpy==2.3.5
+sentencepiece

@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+runs/
+input_audio/
+processed/
+*.pt
+*.safetensors

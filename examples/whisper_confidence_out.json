@@ -1,0 +1,34 @@
+{
+  "file_confidence": 0.9785,
+  "mean_confidence": 0.9774,
+  "total_speech_seconds": 14.76,
+  "segments": [
+    {
+      "start_global": 0.0,
+      "end_global": 7.0,
+      "duration": 7.0,
+      "text": "The University Software Laboratory opened a new testing workspace on Monday.",
+      "avg_logprob": -0.15473477045694986,
+      "no_speech_prob": 0.0075833676382899284,
+      "confidence": 0.9847
+    },
+    {
+      "start_global": 6.233,
+      "end_global": 11.233,
+      "duration": 5.0,
+      "text": "Three students tested a monitoring application and found two minor errors.",
+      "avg_logprob": -0.31641858418782554,
+      "no_speech_prob": 0.01388774998486042,
+      "confidence": 0.9705
+    },
+    {
+      "start_global": 11.942,
+      "end_global": 14.702,
+      "duration": 2.76,
+      "text": "The team plans to repeat the test on Friday.",
+      "avg_logprob": -0.2944007653456468,
+      "no_speech_prob": 0.008444848470389843,
+      "confidence": 0.977
+    }
+  ]
+}

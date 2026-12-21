@@ -1,0 +1,13 @@
+clip_id,language,mean_segment_confidence,perplexity
+english-01,English,0.8429,10.93515638
+english-02,English,0.8762,16.86519337
+english-03,English,0.8408,15.03659986
+german-01,German,0.9367,53.67553711
+german-02,German,0.8958,29.27801895
+german-03,German,0.9151,45.50759506
+hindi-01,Hindi,0.6522,71.15312154
+hindi-02,Hindi,0.7733,54.26435642
+hindi-03,Hindi,0.8445,28.40156123
+dutch-01,Dutch,0.8384,59.87896526
+dutch-02,Dutch,0.9041,51.10116266
+dutch-03,Dutch,0.6894,143.342698
